@@ -8,3 +8,4 @@
 | `tb_led_controller.vhd` | banc de test de `led_controller` | |
 
 **Outils :** VHDL, Xilinx Vivado
+![Zedboard](images/zedboard.jpg)
